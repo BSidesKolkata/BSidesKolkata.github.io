@@ -35,7 +35,7 @@ const room2Trainers = [
     name: "Debraj Dey",
     initials: "DD",
     image: debraj,
-    role: "Threat Intel @ Arctic Wolf | Deception Technology Adversary Research",
+    role: "Senior Threat Intelligence Researcher @ Arctic Wolf Networks | Deception Technology Adversary Research",
     linkedInHandle: "https://www.linkedin.com/in/0d3yd3b/",
   },
   {
@@ -99,7 +99,7 @@ function TrainerCard({ trainer, topic }) {
       {topic && (
         <p className="mt-4 border-t border-white/10 pt-3 text-left text-sm leading-relaxed text-white/70">
           <span className="font-semibold text-[#eb4b19]">Topic: </span>
-          {topic}
+      <span className="font-bold text-white">{topic}</span>
         </p>
       )}
     </article>
@@ -196,7 +196,7 @@ const Training = () => {
                 </p>
                 {track.comingSoon ? (
                   <p className="py-4 text-left text-lg font-semibold text-white/70">
-                    Coming soon
+                    Announcing soon
                   </p>
                 ) : (
                   <TrainerCard trainer={track.trainer} topic={track.topic} />
@@ -224,7 +224,8 @@ const Training = () => {
               Room 2
             </h3>
             <p className="mt-3 text-left text-sm font-semibold leading-relaxed text-white/80">
-              Threat Hunting &amp; Detection Engineering
+              From Intel to Alert
+Threat Intelligence-Augmented Detection Engineering & Threat Hunting Detect, Hunt, Repeat: Building the Modern Defense Loop (Emphasizes the continuous feedback cycle between the three pillars)
             </p>
           </div>
 
