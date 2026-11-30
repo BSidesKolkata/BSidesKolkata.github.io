@@ -7,6 +7,8 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import debraj from "@/assets/teams/Debraj.png";
 import debanjan from "@/assets/trainers/debanjan.png";
+import akash from "@/assets/trainers/Akash.jpeg";
+import romit from "@/assets/trainers/Romit.jpg";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -39,12 +41,14 @@ const room2Trainers = [
   {
     name: "Akash Majumder",
     initials: "AM",
-    role: "Senior Security Engineer @ Concentrix | SOC Engineering & AI-Driven Security Automation",
+    image: akash,
+    role: "Lead Engineer @ Concentrix | SOC Engineering & AI-Driven Security Automation",
     linkedInHandle: "https://www.linkedin.com/in/akashmajumder200/",
   },
   {
     name: "Romit (Kumar) Bakshi",
     initials: "RB",
+    image: romit,
     role: "Associate Security (SOC) Analyst | SOC, SIEM, SOAR",
     linkedInHandle: "https://www.linkedin.com/in/romit-bakshi/",
   },
