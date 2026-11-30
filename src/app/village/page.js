@@ -1,5 +1,5 @@
 import Link from "next/link";
-import namrata from "@/assets/village/namrata.jpg";
+//import namrata from "@/assets/village/namrata.jpg";
 import { FaArrowLeft } from "react-icons/fa6";
 import linkedIn from "@/assets/icons/Vector (2).svg";
 import Image from "next/image";
@@ -15,6 +15,7 @@ const CodeOfConduct = () => {
           </div>
         </Link>
       </div>
+      {/*
       <div className="flex flex-col items-center w-full">
         <h1 className="text-white md:text-start font-semibold text-start text-4xl md:text-5xl mb-7 font-[family-name:var(--font-protestG-regular)]">
           VILLAGE
@@ -98,7 +99,7 @@ const CodeOfConduct = () => {
             </div>
           </div>
         </div>
-      </div>
+      </div>*/}
     </div>
   );
 };
