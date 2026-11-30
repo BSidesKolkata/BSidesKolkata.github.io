@@ -2,7 +2,8 @@
 
 import React, { useRef, useEffect } from "react";
 import SpeackerCard from "../SpeackerCard";
-import praween from "@/assets/speakers/keynote/praween.jpg";
+import niks from "@/assets/speakers/keynote/niks.jpg";
+import idg from "@/assets/speakers/keynote/idg.jpeg";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
@@ -86,20 +87,32 @@ const KeyNoteSpeakers = () => {
       </p> */}
 
       {/* Speaker Cards Section */}
-      <div className="flex flex-col md:flex-row gap-8 items-center justify-center md:gap-14 mt-10 w-full">
+      <div className="flex flex-wrap justify-center gap-8 md:gap-14 mt-10 w-full max-w-6xl">
         {[
           {
-            image: praween,
-            text: "Praween Prakash IPS",
-            desc: "Superintendent of Police, Darjeeling",
-            twitterHandle: "https://x.com/praweenprakash?lang=en",
+            image: idg,
+            text: "Indranil Das Gupta",
+            desc: "CTO & Founder @ L2C2 Technologies | Co-founded ILUG-CAL (Indian Linux User Group – Kolkata) in 1999 |Core Contributions: Koha ILS (Release Team & top Asian contributor), Ankur Bangla, OpenOffice.org, GNOME Desktop, DSpace, and Wikimedia Foundation",
+            linkedInHandle: "https://www.linkedin.com/in/indranil-das-gupta-1178481/",
+          },
+          {
+            image: niks,
+            text: "Nikhil Shrivastava (niksthehacker)",
+            desc: "Founder of Security BSides Ahmedabad | Most Trusted Hacker at RSA in 2019 and Legend Hacker by Synack in 2021 | Speaker @ GISEC, Black Hat USA, and DEFCON",
+            twitterHandle: "https://x.com/niksthehacker?lang=en",
+            linkedInHandle: "https://in.linkedin.com/in/nikhilksrivastava",
           },
         ].map((speaker, index) => (
-          <div key={index} ref={(el) => (cardRefs.current[index] = el)}>
+          <div
+            key={index}
+            ref={(el) => (cardRefs.current[index] = el)}
+            className="w-full md:w-[calc(50%-1.75rem)] xl:w-[calc(33.333%-2.34rem)]"
+          >
             <SpeackerCard
               imagePath={speaker.image}
               text={speaker.text}
               desc={speaker.desc}
+              isAnnounced
               {...(speaker.linkedInHandle && {
                 linkedInHandle: speaker.linkedInHandle,
               })}

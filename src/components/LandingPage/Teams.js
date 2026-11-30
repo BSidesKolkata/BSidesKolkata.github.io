@@ -92,7 +92,7 @@ const CoreTeams = () => {
           {
             image: sayantan,
             text: "Sayantan Datta",
-            desc: "Founder @BSides Kolkata",
+            desc: "Co-Founder @BSides Kolkata",
             linkedInHandle:
               "https://www.linkedin.com/in/sayantan/?trk=blended-typeahead",
             twitterHandle: "https://x.com/SayantanHack",

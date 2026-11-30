@@ -163,7 +163,7 @@ const Navbar = () => {
               About
             </Link>
             <Link
-              href="#schedule"
+              href="/schedule"
               className="text-white text-sm lg:text-base font-medium nav-link"
             >
               Schedule
@@ -275,7 +275,7 @@ const Navbar = () => {
             About
           </Link>
           <Link
-              href="#schedule"
+              href="/schedule"
             className="text-white text-base font-medium nav-link"
             onClick={() => setIsSidebarOpen(false)}
           >

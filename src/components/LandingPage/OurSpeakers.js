@@ -10,7 +10,9 @@ import rajdeep from "@/assets/speakers/tech/Rajdeep.png";
 import kumarA from "@/assets/speakers/tech/KumarA.jpg";
 import aditi from "@/assets/speakers/tech/Aditi.jpg";
 import arka from "@/assets/speakers/tech/Arka.jpg";
-//import amit from "@/assets/speakers/tech/amit.jpg";
+import sudipta from "@/assets/speakers/tech/Sudipta.jpg";
+import anuvab from "@/assets/speakers/tech/Anuvab.jpg";
+import agnibha from "@/assets/speakers/tech/agnibha.jpg";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
@@ -165,25 +167,28 @@ const OurSpeakers = () => {
             topic: "Decision Intelligence guided fuzzing for uncovering vulnerabilities at scale",
             linkedInHandle: "https://www.linkedin.com/in/arkaprabhachakraborty/",
           },
+          {
+            image: sudipta,
+            text: "Sudipta Pramanik",
+            desc: "Senior Detection and Response Analyst @ SentinelOne",
+            topic: "RMM Abuse: Legitimate Tools, Malicious Intent",
+            linkedInHandle: "https://www.linkedin.com/in/sudiptapramanik/",
+          },
+          {
+            image: anuvab,
+            text: "Anuvab Chakravarty",
+            desc: "R&D Engineer @Keysight Technologies",
+            topic: "The Safety Breadcrumbs: Signature-Based Detection of Hidden Guardrails in LLM Inference",
+            linkedInHandle: "https://www.linkedin.com/in/anuvab-chakravarty/",
+          },
+          {
+            image: agnibha,
+            text: "Agnibha Dutta",
+            desc: "vCISO @Artelus Ai",
+            topic: "Leaking on the Move: Investigating  Multi-Vector API Flaws Exposing Millions  of Automotive Records",
+            linkedInHandle: "https://www.linkedin.com/in/y0gi"
+          },
           {/*
-            image: gaurav,
-            text: "Gaurav Batra",
-            desc: "Founder & CEO @CyberFrat",
-            linkedInHandle: "https://www.linkedin.com/in/gauvbatra",
-          },
-          {
-            image: gaurav,
-            text: "Gaurav Batra",
-            desc: "Founder & CEO @CyberFrat",
-            linkedInHandle: "https://www.linkedin.com/in/gauvbatra",
-          },
-          {
-            image: gaurav,
-            text: "Gaurav Batra",
-            desc: "Founder & CEO @CyberFrat",
-            linkedInHandle: "https://www.linkedin.com/in/gauvbatra",
-          },
-          {
            image: gaurav,
             text: "Gaurav Batra",
             desc: "Founder & CEO @CyberFrat",

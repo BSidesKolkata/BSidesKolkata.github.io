@@ -8,6 +8,7 @@ import PassesSection from "@/components/LandingPage/PassesSection";
 import Sponsers from "@/components/LandingPage/Sponsers";
 import CoreTeams from "@/components/LandingPage/Teams";
 import Timeline from "@/components/LandingPage/TimeLine";
+import Training from "@/components/LandingPage/Training";
 import VolunteersTeams from "@/components/LandingPage/Volunteers";
 
 export default function Home() {
@@ -18,8 +19,9 @@ export default function Home() {
       <Timeline />
       <About />
       <CFPpanel />
-      {/* <KeyNoteSpeakers /> */}
+       <KeyNoteSpeakers /> 
        <OurSpeakers /> 
+       <Training />
       <PassesSection />
       <Sponsers />
       <CoreTeams />
