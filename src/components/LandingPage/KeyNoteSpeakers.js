@@ -2,7 +2,7 @@
 
 import React, { useRef, useEffect } from "react";
 import SpeackerCard from "../SpeackerCard";
-import niks from "@/assets/speakers/keynote/niks.jpg";
+import niks from "@/assets/speakers/keynote/niks.jpeg";
 import idg from "@/assets/speakers/keynote/idg.jpeg";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";

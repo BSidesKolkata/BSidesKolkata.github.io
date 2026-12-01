@@ -4,9 +4,12 @@ import anuvab from "@/assets/speakers/tech/Anuvab.jpg";
 import agnibha from "@/assets/speakers/tech/agnibha.jpg";
 import arka from "@/assets/speakers/tech/Arka.jpg";
 import aditi from "@/assets/speakers/tech/Aditi.jpg";
+import kumarA from "@/assets/speakers/tech/KumarA.jpg";
 import danish from "@/assets/speakers/tech/danish2.jpg";
 import harshit from "@/assets/speakers/tech/Harshit.jpeg";
 import nikhil from "@/assets/speakers/keynote/niks.jpg";
+import indranil from "@/assets/speakers/keynote/idg.jpeg";
+import sabuj from "@/assets/teams/SKCsir.jpeg";
 import rahul from "@/assets/speakers/tech/Rahul.jpeg";
 import rajdeep from "@/assets/speakers/tech/Rajdeep.png";
 import sudipta from "@/assets/speakers/tech/Sudipta.jpg";
@@ -25,45 +28,16 @@ const days = [
     label: "DAY 1",
     date: "Friday, 4th December 2026",
     sessions: [
-      {
-        time: "09:30 AM - 10:30 AM",
-        type: "session",
-        sessionTitle: "Inaugural Session & Opening Keynote",
-        speakerName: "University of Calcutta Dignitaries & Guests",
-        role: "University of Calcutta",
-        talkTitle: "Opening Ceremony, Address & Keynote",
-      },
-      {
-        time: "10:30 AM - 11:15 AM",
-        type: "talk",
-        speakerName: "Harshit Gupta",
-        image: harshit,
-        role: "Senior Product Security Engineer, Better World Tech (Zeta)",
-        talkTitle:
-          "One IDOR, Twenty-Six Siblings: Hunting Authorization Bugs as Families, Not Findings",
-      },
-      {
-        time: "11:15 AM - 12:00 PM",
-        type: "talk",
-        speakerName: "Rahul Mishra",
-        image: rahul,
-        role: "Security Researcher, Quick Heal Technologies",
-        talkTitle:
-          "It Hides When You Look: Reverse Engineering a Python Malware Kit That Mines Crypto and Steals Data",
-      },
-      {
-        time: "12:00 PM - 12:45 PM",
-        type: "talk",
-        speakerName: "Mohammed Danish Amber",
-        image: danish,
-        role: "Project Manager, Cognizant",
-        talkTitle: "Did Your SOC See the Agent Go Rogue?",
-      },
-      {
-        time: "12:45 PM - 01:00 PM",
-        type: "break",
-        sessionTitle: "Morning Wrap & Networking Buffer",
-      },
+      { time: "09:00 AM - 09:30 AM", type: "break", sessionTitle: "Registration", speakerName: "Check-in & Delegate Collection", talkTitle: "Welcome desk opens" },
+      { time: "09:30 AM - 09:45 AM", type: "session", sessionTitle: "Inaugural Address", speakerName: "Prof. (Dr.) Sabuj Kumar Chaudhuri", image: sabuj, role: "Head, IPR Cell & Dept. of Lib. Sci., University of Calcutta", talkTitle: "Opening Remarks & Academic-Industry Synergy" },
+      { time: "09:45 AM - 10:25 AM", type: "talk", sessionTitle: "Day 1 Keynote", speakerName: "Indranil Das Gupta", image: indranil, role: "FOSS Pioneer & CTO, L2C2 Tech", talkTitle: "30 Years of FOSS & Linux: Cybersecurity, Open Source & Digital Privacy" },
+      { time: "10:25 AM - 10:30 AM", type: "break", sessionTitle: "Transition Break", speakerName: "5-Minute Speaker Transition" },
+      { time: "10:30 AM - 11:05 AM", type: "talk", sessionTitle: "Technical Track 1", speakerName: "Harshit Gupta", image: harshit, role: "Sr. Product Security Engineer, Better World Tech", talkTitle: "One IDOR, Twenty-Six Siblings: Hunting Authorization Bugs as Families, Not Findings" },
+      { time: "11:05 AM - 11:10 AM", type: "break", sessionTitle: "Transition Break", speakerName: "5-Minute Speaker Transition" },
+      { time: "11:10 AM - 11:45 AM", type: "talk", sessionTitle: "Technical Track 2", speakerName: "Rahul Mishra", image: rahul, role: "Security Researcher, Quick Heal", talkTitle: "It Hides When You Look: Reverse Engineering a Python Malware Kit That Mines Crypto & Steals Data" },
+      { time: "11:45 AM - 11:50 AM", type: "break", sessionTitle: "Transition Break", speakerName: "5-Minute Speaker Transition" },
+      { time: "11:50 AM - 12:25 PM", type: "talk", sessionTitle: "Technical Track 3", speakerName: "Mohammed Danish Amber", image: danish, role: "Project Manager, Cognizant", talkTitle: "Did Your SOC See the Agent Go Rogue?" },
+      { time: "12:25 PM - 01:00 PM", type: "break", sessionTitle: "Morning Wrap & Buffer", speakerName: "Networking & Session Q&A" },
       {
         time: "01:00 PM - 02:00 PM",
         type: "break",
@@ -71,37 +45,11 @@ const days = [
         speakerName: "Networking & Refreshments",
         talkTitle: "1 Hour Lunch Block",
       },
-      {
-        time: "02:00 PM - 02:45 PM",
-        type: "talk",
-        speakerName: "Rajdeep Das",
-        image: rajdeep,
-        role: "Research Fellow, IEM-UEM Kolkata",
-        talkTitle: "From Broken Signatures to Quantum-Resilient DNS: Inside ABHED",
-        note: "Scheduled from 2:00 PM onwards per speaker preference.",
-      },
-      {
-        time: "02:45 PM - 03:30 PM",
-        type: "talk",
-        speakerName: "Dr. Agnibha Dutta (y0gi)",
-        image: agnibha,
-        role: "vCISO, Artelus AI",
-        talkTitle:
-          "Leaking on the Move: Investigating Multi-Vector API Flaws Exposing Millions of Automotive Records",
-      },
-      {
-        time: "03:30 PM - 04:00 PM",
-        type: "break",
-        sessionTitle: "High Tea & Networking Break",
-        speakerName: "Foyer Networking",
-      },
-      {
-        time: "04:00 PM - 05:30 PM",
-        type: "session",
-        sessionTitle: "Day 1 Closing Track & Panel",
-        speakerName: "Organizing Committee & Community Leads",
-        talkTitle: "Community Announcements & Day 1 Wrap-up",
-      },
+      { time: "02:00 PM - 02:35 PM", type: "talk", sessionTitle: "Technical Track 4", speakerName: "Sudipta Pramanik", image: sudipta, role: "Sr. Detection & Response Analyst, SentinelOne", talkTitle: "RMM Abuse: Legitimate Tools, Malicious Intent" },
+      { time: "02:35 PM - 02:40 PM", type: "break", sessionTitle: "Transition Break", speakerName: "5-Minute Speaker Transition" },
+      { time: "02:40 PM - 03:15 PM", type: "talk", sessionTitle: "Technical Track 5", speakerName: "Dr. Agnibha Dutta (y0gi)", image: agnibha, role: "vCISO, Artelus AI", talkTitle: "Leaking on the Move: Investigating Multi-Vector API Flaws Exposing Millions of Automotive Records" },
+      { time: "03:15 PM - 03:45 PM", type: "break", sessionTitle: "High Tea", speakerName: "Foyer Networking", talkTitle: "Networking Break" },
+      { time: "03:45 PM - 05:30 PM", type: "session", sessionTitle: "Community Track", speakerName: "Organizing Team & Community Leads", talkTitle: "Cross-Community Panel & Day 1 Wrap-up" },
     ],
   },
   {
@@ -109,48 +57,14 @@ const days = [
     label: "DAY 2",
     date: "Saturday, 5th December 2026",
     sessions: [
-      {
-        time: "09:30 AM - 10:30 AM",
-        type: "talk",
-        sessionTitle: "Day 2 Keynote Address",
-        speakerName: "Nikhil Shrivastava (niksthehacker)",
-        image: nikhil,
-        role: "Founder of Security BSides Ahmedabad; speaker at GISEC, Black Hat USA, and DEFCON",
-        talkTitle: "Keynote Address",
-      },
-      {
-        time: "10:30 AM - 11:15 AM",
-        type: "talk",
-        speakerName: "Sudipta Pramanik",
-        image: sudipta,
-        role: "Senior Detection & Response Analyst, SentinelOne",
-        talkTitle: "RMM Abuse: Legitimate Tools, Malicious Intent",
-      },
-      {
-        time: "11:15 AM - 12:00 PM",
-        type: "talk",
-        speakerName: "Aditya Goswami",
-        image: aditya,
-        role: "IT Security Analyst II, TD Williamson India",
-        talkTitle:
-          "Temporal Regression Testing of Stateful SIEM Correlation Logic Through Deterministic Event Replay",
-        note: "Scheduled on December 5th per speaker preference.",
-      },
-      {
-        time: "12:00 PM - 12:45 PM",
-        type: "talk",
-        speakerName: "Arkaprabha Chakraborty",
-        image: arka,
-        role: "Senior Engineer, Qualcomm",
-        talkTitle:
-          "Decision Intelligence guided fuzzing for uncovering vulnerabilities at scale",
-        note: "Scheduled on December 5th per speaker preference.",
-      },
-      {
-        time: "12:45 PM - 01:00 PM",
-        type: "break",
-        sessionTitle: "Morning Wrap & Buffer",
-      },
+      { time: "09:00 AM - 09:30 AM", type: "break", sessionTitle: "Registration", speakerName: "Check-in & Delegate Collection", talkTitle: "Welcome desk opens" },
+      { time: "09:30 AM - 10:10 AM", type: "talk", sessionTitle: "Day 2 Keynote", speakerName: "Nikhil Srivastava", image: nikhil, role: "Founder, BSides Ahmedabad", talkTitle: "Building Grassroots Security Communities & Offensive Research Lessons" },
+      { time: "10:10 AM - 10:15 AM", type: "break", sessionTitle: "Transition Break", speakerName: "5-Minute Speaker Transition" },
+      { time: "10:15 AM - 10:55 AM", type: "break", sessionTitle: "Morning Buffer", speakerName: "Networking & Session Preparation", talkTitle: "40-Minute Buffer" },
+      { time: "10:55 AM - 11:30 AM", type: "talk", sessionTitle: "Technical Track 2", speakerName: "Aditya Goswami", image: aditya, role: "IT Security Analyst II, TD Williamson", talkTitle: "Temporal Regression Testing of Stateful SIEM Correlation Logic Through Deterministic Event Replay" },
+      { time: "11:30 AM - 11:35 AM", type: "break", sessionTitle: "Transition Break", speakerName: "5-Minute Speaker Transition" },
+      { time: "11:35 AM - 12:10 PM", type: "talk", sessionTitle: "Technical Track 3", speakerName: "Arkaprabha Chakraborty", image: arka, role: "Senior Engineer, Qualcomm", talkTitle: "Decision Intelligence Guided Fuzzing for Uncovering Vulnerabilities at Scale" },
+      { time: "12:10 PM - 01:00 PM", type: "break", sessionTitle: "Morning Wrap & Buffer", speakerName: "Networking & Session Q&A" },
       {
         time: "01:00 PM - 02:00 PM",
         type: "break",
@@ -158,38 +72,11 @@ const days = [
         speakerName: "Networking & Refreshments",
         talkTitle: "1 Hour Lunch Block",
       },
-      {
-        time: "02:00 PM - 02:45 PM",
-        type: "talk",
-        speakerName: "Aditi Sharma",
-        image: aditi,
-        role: "R&D Engineer, Keysight Technologies",
-        talkTitle:
-          "The Decoder Gap: Exploiting Preprocessing Differentials in Multimodal Multi-Agent Systems",
-        note: "Scheduled on December 5th per speaker preference.",
-      },
-      {
-        time: "02:45 PM - 03:30 PM",
-        type: "talk",
-        speakerName: "Anuvab Chakravarty",
-        image: anuvab,
-        role: "R&D Engineer (AI Systems Researcher), Keysight Technologies",
-        talkTitle:
-          "The Safety Breadcrumbs: Signature-Based Detection of Hidden Guardrails in LLM Inference",
-      },
-      {
-        time: "03:30 PM - 04:00 PM",
-        type: "break",
-        sessionTitle: "High Tea & Final Networking",
-        speakerName: "Foyer Networking",
-      },
-      {
-        time: "04:00 PM - 05:30 PM",
-        type: "session",
-        sessionTitle: "Valedictory & Awards Ceremony",
-        speakerName: "Organizing Committee & Faculty",
-        talkTitle: "Speaker Felicitation, Volunteer Recognition & Closing Remarks",
-      },
+      { time: "02:00 PM - 02:35 PM", type: "talk", sessionTitle: "Technical Track 4", speakerName: "Aditi Sharma & Kumar Aditya", images: [aditi, kumarA], role: "Keysight Technologies", talkTitle: "The Decoder Gap: Exploiting Preprocessing Differentials in Multimodal Multi-Agent Systems" },
+      { time: "02:35 PM - 02:40 PM", type: "break", sessionTitle: "Transition Break", speakerName: "5-Minute Speaker Transition" },
+      { time: "02:40 PM - 03:15 PM", type: "talk", sessionTitle: "Technical Track 5", speakerName: "Anuvab Chakravarty & Kumar Aditya", images: [anuvab, kumarA], role: "Keysight Technologies", talkTitle: "The Safety Breadcrumbs: Signature-Based Detection of Hidden Guardrails in LLM Inference" },
+      { time: "03:15 PM - 03:50 PM", type: "talk", sessionTitle: "Technical Track 6", speakerName: "Rajdeep Das", image: rajdeep, role: "Research Fellow, IEM-UEM", talkTitle: "From Broken Signatures to Quantum-Resilient DNS: Inside ABHED" },
+      { time: "03:50 PM - 05:30 PM", type: "session", sessionTitle: "Valedictory", speakerName: "CU Faculty & BSides Kolkata Team", talkTitle: "Felicitation of Speakers, Volunteer Awards & Closing Ceremony" },
     ],
   },
 ];
@@ -217,14 +104,19 @@ function ScheduleItem({ session }) {
       </div>
 
       <div className="flex min-w-0 items-start gap-4">
-        {session.image && (
-          <Image
-            src={session.image}
-            alt={session.speakerName}
-            width={80}
-            height={80}
-            className="h-16 w-16 shrink-0 rounded-xl object-cover ring-1 ring-white/15 sm:h-20 sm:w-20"
-          />
+        {(session.images || (session.image ? [session.image] : [])).length > 0 && (
+          <div className="flex shrink-0 -space-x-3">
+            {(session.images || [session.image]).map((speakerImage, index) => (
+              <Image
+                key={index}
+                src={speakerImage}
+                alt={session.speakerName}
+                width={80}
+                height={80}
+                className="h-16 w-16 rounded-xl object-cover ring-2 ring-[#171717] sm:h-20 sm:w-20"
+              />
+            ))}
+          </div>
         )}
         <div className="min-w-0">
           {session.sessionTitle && (
@@ -277,7 +169,8 @@ export default function SchedulePage() {
           </h1>
           <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-white/60 sm:text-base">
             Two days of security talks, community sessions, and networking at
-            BSides Kolkata 2026.
+            BSides Kolkata 2026, Chandramukhi Kadambini Hall, Central Library,
+            University of Calcutta.
           </p>
 
           <div className="mt-8 grid gap-3 text-left sm:grid-cols-3">
@@ -285,13 +178,13 @@ export default function SchedulePage() {
               <p className="text-xs font-semibold uppercase tracking-wider text-white/45">
                 Daily hours
               </p>
-              <p className="mt-1 font-semibold">09:30 AM - 05:30 PM</p>
+              <p className="mt-1 font-semibold">09:00 AM - 05:30 PM</p>
             </div>
             <div className="rounded-xl border border-white/10 bg-white/[0.03] p-4">
               <p className="text-xs font-semibold uppercase tracking-wider text-white/45">
                 Talk slots
               </p>
-              <p className="mt-1 font-semibold">45 min: 35 min + 10 min Q&amp;A</p>
+              <p className="mt-1 font-semibold">35 minutes per technical talk</p>
             </div>
             <div className="rounded-xl border border-white/10 bg-white/[0.03] p-4">
               <p className="text-xs font-semibold uppercase tracking-wider text-white/45">
@@ -326,7 +219,7 @@ export default function SchedulePage() {
                     {day.date}
                   </h2>
                 </div>
-                <p className="text-sm text-white/50">09:30 AM - 05:30 PM</p>
+                <p className="text-sm text-white/50">09:00 AM - 05:30 PM</p>
               </div>
               <div className="space-y-3">
                 {day.sessions.map((session) => (
