@@ -31,10 +31,10 @@ const room1Tracks = [
       name: "Debjeet Banerjee",
       initials: "DB",
       image: debjit,
-      role: "Malware Developer @ Black Hills Information Security",
+      role: "Malware Developer @ Black Hills Information Security | ex-Consultant @ Certus",
       //linkedInHandle: " ",
     },
-    topic: "He curate malware and tools for testers, publishes research, discovers new bypasses and creates automation pipelines. ExConsultant with Certus and a Researcher with Payatu.",
+    topic: "Malware Workshop",
   },
 ];
 
