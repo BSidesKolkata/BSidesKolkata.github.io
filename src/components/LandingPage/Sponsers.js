@@ -9,6 +9,9 @@ import aiclub from "@/assets/sponsers/AI_Club.jpg";
 import digi from "@/assets/sponsers/digi.png";
 import cu from "@/assets/sponsers/cu.jpeg";
 import ipr from "@/assets/sponsers/ipr.jpeg";
+import iem from "@/assets/sponsers/iem.jpeg";
+import uem from "@/assets/sponsers/uem.jpeg";
+import iit from "@/assets/sponsers/iit.jpg";
 import Link from "next/link";
 
 gsap.registerPlugin(ScrollTrigger);
@@ -17,6 +20,9 @@ const sponsorCategories = {
   COLLABORATORS: [
     { name: "CU", image: cu },
     { name: "IPR", image: ipr },
+    { name: "IEM", image: iem },
+    { name: "UEM", image: uem },
+    { name: "IIT", image: iit },
   ],
   "SPONSORS": [
     { name: "Digi", image: digi }

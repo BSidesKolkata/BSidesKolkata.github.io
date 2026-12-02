@@ -150,7 +150,14 @@ const CoreTeams = () => {
             desc: "Graphic Designer @BSides Kolkata",
             instaHandle:
               "https://www.instagram.com/dark_tree67?igsh=MWwzcWl4aDdnbmx4Nw==",
-          },
+          },{/*
+            image: kishan,
+            text: "Kishan Acharya",
+            desc: "Core Contributor & \nModerator @BSides Kolkata",
+            linkedInHandle: "https://www.linkedin.com/in/kishan-acharya/",
+            twitterHandle:
+              "https://x.com/Byte_Defender?t=ChYQnMiZ0mzKP5ea3WNfJg&s=09",
+          */}
         ].map((speaker, index) => (
           <div
             key={index}
