@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Image from "next/image";
@@ -10,11 +10,32 @@ import Link from "next/link";
 gsap.registerPlugin(ScrollTrigger);
 
 const HeroSection = () => {
+  const [timeRemaining, setTimeRemaining] = useState(null);
   const titleRef = useRef(null);
   const textRef = useRef(null);
   const buttonRef = useRef(null);
   const imageRef = useRef(null);
   const oneLinerRef = useRef(null);
+
+  useEffect(() => {
+    const registrationDeadline = new Date(
+      "2026-12-02T23:59:00+05:30"
+    ).getTime();
+
+    const updateCountdown = () => {
+      const remaining = Math.max(registrationDeadline - Date.now(), 0);
+      setTimeRemaining(remaining);
+      return remaining > 0;
+    };
+
+    if (!updateCountdown()) return;
+
+    const interval = setInterval(() => {
+      if (!updateCountdown()) clearInterval(interval);
+    }, 1000);
+
+    return () => clearInterval(interval);
+  }, []);
 
   useEffect(() => {
     gsap.fromTo(
@@ -112,6 +133,41 @@ const HeroSection = () => {
           >
             Register yourself
           </Link>
+          <div className="text-center text-white" aria-live="polite">
+            {timeRemaining === null ? null : timeRemaining === 0 ? (
+              <p className="text-lg font-semibold">Registration is closed</p>
+            ) : (
+              <>
+                <p className="mb-2 text-sm md:text-base font-semibold">
+                  Registration closes in
+                </p>
+                <div className="flex items-center justify-center gap-2 md:gap-4">
+                  {[
+                    ["Days", Math.floor(timeRemaining / 86400000)],
+                    ["Hours", Math.floor((timeRemaining % 86400000) / 3600000)],
+                    ["Minutes", Math.floor((timeRemaining % 3600000) / 60000)],
+                    ["Seconds", Math.floor((timeRemaining % 60000) / 1000)],
+                  ].map(([label, value], index) => (
+                    <div className="flex items-center gap-2 md:gap-4" key={label}>
+                      {index > 0 && (
+                        <span className="text-xl md:text-2xl text-[#F5BE3D]">
+                          :
+                        </span>
+                      )}
+                      <div className="flex flex-col items-center">
+                        <span className="text-2xl md:text-4xl font-semibold font-[family-name:var(--font-protestG-regular)]">
+                          {String(value).padStart(2, "0")}
+                        </span>
+                        <span className="text-xs md:text-sm text-[#F5BE3D]">
+                          {label}
+                        </span>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </>
+            )}
+          </div>
         </div>
       </div>
     </div>
