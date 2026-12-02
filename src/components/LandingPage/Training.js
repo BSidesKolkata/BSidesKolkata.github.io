@@ -9,6 +9,7 @@ import debraj from "@/assets/teams/Debraj.png";
 import debanjan from "@/assets/trainers/debanjan.png";
 import akash from "@/assets/trainers/Akash.jpeg";
 import romit from "@/assets/trainers/Romit.jpg";
+import debjit from "@/assets/trainers/debjit.jpg";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -26,7 +27,14 @@ const room1Tracks = [
   },
   {
     label: "Track 2",
-    comingSoon: true,
+    trainer: {
+      name: "Debjeet Banerjee",
+      initials: "DB",
+      image: debjit,
+      role: "Malware Developer @ Black Hills Information Security",
+      //linkedInHandle: " ",
+    },
+    topic: "He curate malware and tools for testers, publishes research, discovers new bypasses and creates automation pipelines. ExConsultant with Certus and a Researcher with Payatu.",
   },
 ];
 
