@@ -18,6 +18,7 @@ import debjit from "@/assets/trainers/debjit.jpg";
 import debraj from "@/assets/teams/Debraj.png";
 import akash from "@/assets/trainers/Akash.jpeg";
 import romit from "@/assets/trainers/Romit.jpg";
+import amlan from "@/assets/speakers/keynote/Amlan.png";
 import { FaArrowLeft } from "react-icons/fa";
 import Link from "next/link";
 
@@ -42,19 +43,19 @@ const days = [
       { time: "12:25 PM - 01:00 PM", type: "talk", sessionTitle: "Technical Track 2", speakerName: "Rahul Mishra", image: rahul, role: "Security Researcher, Quick Heal", talkTitle: "It Hides When You Look: Reverse Engineering a Python Malware Kit That Mines Crypto & Steals Data" },
       { time: "01:00 PM - 01:05 PM", type: "break", sessionTitle: "Transition Break", speakerName: "5-Minute Speaker Transition" },
       { time: "01:05 PM - 01:40 PM", type: "talk", sessionTitle: "Technical Track 3", speakerName: "Mohammed Danish Amber", image: danish, role: "Project Manager, Cognizant", talkTitle: "Did Your SOC See the Agent Go Rogue?" },
-      { time: "01:40 PM - 02:15 PM", type: "break", sessionTitle: "Morning Wrap & Buffer", speakerName: "Networking & Session Q&A" },
       {
-        time: "02:15 PM - 03:15 PM",
+        time: "01:40 PM - 02:40 PM",
         type: "break",
         sessionTitle: "Lunch Break",
         speakerName: "Networking & Refreshments",
         talkTitle: "1 Hour Lunch Block",
       },
-      { time: "03:15 PM - 03:50 PM", type: "talk", sessionTitle: "Technical Track 4", speakerName: "Sudipta Pramanik", image: sudipta, role: "Sr. Detection & Response Analyst, SentinelOne", talkTitle: "RMM Abuse: Legitimate Tools, Malicious Intent" },
-      { time: "03:50 PM - 03:55 PM", type: "break", sessionTitle: "Transition Break", speakerName: "5-Minute Speaker Transition" },
-      { time: "03:55 PM - 04:30 PM", type: "talk", sessionTitle: "Technical Track 5", speakerName: "Dr. Agnibha Dutta (y0gi)", image: agnibha, role: "vCISO, Artelus AI", talkTitle: "Leaking on the Move: Investigating Multi-Vector API Flaws Exposing Millions of Automotive Records" },
-      { time: "04:30 PM - 05:00 PM", type: "break", sessionTitle: "High Tea", speakerName: "Foyer Networking", talkTitle: "Networking Break" },
-      { time: "05:00 PM - 06:45 PM", type: "session", sessionTitle: "Community Track", speakerName: "Organizing Team & Community Leads", talkTitle: "Cross-Community Panel & Day 1 Wrap-up" },
+      { time: "02:50 PM - 03:25 PM", type: "talk", sessionTitle: "Lightning Talk", speakerName: "Prof. (Dr.) Amlan Chakrabarti", image: amlan, role: "Director, A.K. Choudhury School of Information Technology, University of Calcutta, India", talkTitle: "Evolution of Cryptography, AI Security & Post-Quantum Defense (PQC)" },
+      { time: "03:25 PM - 04:00 PM", type: "talk", sessionTitle: "Technical Track 4", speakerName: "Sudipta Pramanik", image: sudipta, role: "Sr. Detection & Response Analyst, SentinelOne", talkTitle: "RMM Abuse: Legitimate Tools, Malicious Intent" },
+      { time: "04:00 PM - 04:05 PM", type: "break", sessionTitle: "Transition Break", speakerName: "5-Minute Speaker Transition" },
+      { time: "04:05 PM - 04:40 PM", type: "talk", sessionTitle: "Technical Track 5", speakerName: "Dr. Agnibha Dutta (y0gi)", image: agnibha, role: "vCISO, Artelus AI", talkTitle: "Leaking on the Move: Investigating Multi-Vector API Flaws Exposing Millions of Automotive Records" },
+      { time: "04:40 PM - 05:10 PM", type: "break", sessionTitle: "High Tea", speakerName: "Foyer Networking", talkTitle: "Networking Break" },
+      { time: "05:10 PM - 06:55 PM", type: "session", sessionTitle: "Community Track", speakerName: "Organizing Team & Community Leads", talkTitle: "Cross-Community Panel & Day 1 Wrap-up" },
     ],
   },
   {
@@ -202,7 +203,7 @@ export default function SchedulePage() {
               <p className="text-xs font-semibold uppercase tracking-wider text-white/45">
                 Daily hours
               </p>
-              <p className="mt-1 font-semibold">10:30 AM - 06:45 PM</p>
+              <p className="mt-1 font-semibold">10:30 AM - 06:55 PM</p>
             </div>
             <div className="rounded-xl border border-white/10 bg-white/[0.03] p-4">
               <p className="text-xs font-semibold uppercase tracking-wider text-white/45">
@@ -214,7 +215,7 @@ export default function SchedulePage() {
               <p className="text-xs font-semibold uppercase tracking-wider text-white/45">
                 Lunch
               </p>
-              <p className="mt-1 font-semibold">02:15 PM - 03:15 PM</p>
+              <p className="mt-1 font-semibold">01:40 PM - 02:40 PM</p>
             </div>
           </div>
 
@@ -248,7 +249,9 @@ export default function SchedulePage() {
                     </p>
                   )}
                 </div>
-                <p className="text-sm text-white/50">10:30 AM - 06:45 PM</p>
+                <p className="text-sm text-white/50">
+                  {day.id === "day-1" ? "10:30 AM - 06:55 PM" : "10:30 AM - 06:45 PM"}
+                </p>
               </div>
               <div className="space-y-3">
                 {day.sessions.map((session) => (

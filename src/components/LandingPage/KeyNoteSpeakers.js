@@ -4,6 +4,7 @@ import React, { useRef, useEffect } from "react";
 import SpeackerCard from "../SpeackerCard";
 import niks from "@/assets/speakers/keynote/niks.jpeg";
 import idg from "@/assets/speakers/keynote/idg.jpeg";
+import amlan from "@/assets/speakers/keynote/Amlan.png";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
@@ -66,6 +67,55 @@ const KeyNoteSpeakers = () => {
     });
   }, []);
 
+  const speakers = [
+    {
+      image: amlan,
+      text: "Prof. (Dr.) Amlan Chakrabarti",
+      desc: "Lightning Talk\nDirector,\nA.K. Choudhury School of Information Technology\nUniversity of Calcutta, India",
+      topic:
+        "Evolution of Cryptography, AI Security & Post-Quantum Defense (PQC)",
+    },
+    {
+      image: idg,
+      text: "Indranil Das Gupta",
+      desc: "CTO & Founder @ L2C2 Technologies | Co-founded ILUG-CAL (Indian Linux User Group – Kolkata) in 1999 |Core Contributions: Koha ILS (Release Team & top Asian contributor), Ankur Bangla, OpenOffice.org, GNOME Desktop, DSpace, and Wikimedia Foundation",
+      linkedInHandle: "https://www.linkedin.com/in/indranil-das-gupta-1178481/",
+    },
+    {
+      image: niks,
+      text: "Nikhil Shrivastava (niksthehacker)",
+      desc: "Founder of Security BSides Ahmedabad | Most Trusted Hacker at RSA in 2019 and Legend Hacker by Synack in 2021 | Speaker @ GISEC, Black Hat USA, and DEFCON",
+      twitterHandle: "https://x.com/niksthehacker?lang=en",
+      linkedInHandle: "https://in.linkedin.com/in/nikhilksrivastava",
+    },
+  ];
+
+  const renderSpeakerCard = (speaker, index) => (
+    <div
+      key={index}
+      ref={(el) => (cardRefs.current[index] = el)}
+      className="w-full md:w-[calc(50%-1.75rem)] xl:w-[calc(33.333%-2.34rem)]"
+    >
+      <SpeackerCard
+        imagePath={speaker.image}
+        text={speaker.text}
+        desc={speaker.desc}
+        topic={speaker.topic}
+        isAnnounced
+        {...(speaker.linkedInHandle && {
+          linkedInHandle: speaker.linkedInHandle,
+        })}
+        {...(speaker.faceBookhandle && {
+          faceBookhandle: speaker.faceBookhandle,
+        })}
+        {...(speaker.twitterHandle && {
+          twitterHandle: speaker.twitterHandle,
+        })}
+        {...(speaker.instaHandle && { instaHandle: speaker.instaHandle })}
+      />
+    </div>
+  );
+
   return (
     <div
       id="speakers"
@@ -87,45 +137,15 @@ const KeyNoteSpeakers = () => {
       </p> */}
 
       {/* Speaker Cards Section */}
-      <div className="flex flex-wrap justify-center gap-8 md:gap-14 mt-10 w-full max-w-6xl">
-        {[
-          {
-            image: idg,
-            text: "Indranil Das Gupta",
-            desc: "CTO & Founder @ L2C2 Technologies | Co-founded ILUG-CAL (Indian Linux User Group – Kolkata) in 1999 |Core Contributions: Koha ILS (Release Team & top Asian contributor), Ankur Bangla, OpenOffice.org, GNOME Desktop, DSpace, and Wikimedia Foundation",
-            linkedInHandle: "https://www.linkedin.com/in/indranil-das-gupta-1178481/",
-          },
-          {
-            image: niks,
-            text: "Nikhil Shrivastava (niksthehacker)",
-            desc: "Founder of Security BSides Ahmedabad | Most Trusted Hacker at RSA in 2019 and Legend Hacker by Synack in 2021 | Speaker @ GISEC, Black Hat USA, and DEFCON",
-            twitterHandle: "https://x.com/niksthehacker?lang=en",
-            linkedInHandle: "https://in.linkedin.com/in/nikhilksrivastava",
-          },
-        ].map((speaker, index) => (
-          <div
-            key={index}
-            ref={(el) => (cardRefs.current[index] = el)}
-            className="w-full md:w-[calc(50%-1.75rem)] xl:w-[calc(33.333%-2.34rem)]"
-          >
-            <SpeackerCard
-              imagePath={speaker.image}
-              text={speaker.text}
-              desc={speaker.desc}
-              isAnnounced
-              {...(speaker.linkedInHandle && {
-                linkedInHandle: speaker.linkedInHandle,
-              })}
-              {...(speaker.faceBookhandle && {
-                faceBookhandle: speaker.faceBookhandle,
-              })}
-              {...(speaker.twitterHandle && {
-                twitterHandle: speaker.twitterHandle,
-              })}
-              {...(speaker.instaHandle && { instaHandle: speaker.instaHandle })}
-            />
-          </div>
-        ))}
+      <div className="mt-10 flex w-full max-w-6xl flex-col items-center gap-8 md:gap-14">
+        <div className="flex w-full justify-center">
+          {renderSpeakerCard(speakers[0], 0)}
+        </div>
+        <div className="flex w-full flex-wrap justify-center gap-8 md:gap-14">
+          {speakers.slice(1).map((speaker, index) =>
+            renderSpeakerCard(speaker, index + 1)
+          )}
+        </div>
       </div>
     </div>
   );
