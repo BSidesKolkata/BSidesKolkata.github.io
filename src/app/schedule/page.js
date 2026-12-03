@@ -13,13 +13,18 @@ import sabuj from "@/assets/teams/SKCsir.jpeg";
 import rahul from "@/assets/speakers/tech/Rahul.jpeg";
 import rajdeep from "@/assets/speakers/tech/Rajdeep.png";
 import sudipta from "@/assets/speakers/tech/Sudipta.jpg";
+import debanjan from "@/assets/trainers/debanjan.png";
+import debjit from "@/assets/trainers/debjit.jpg";
+import debraj from "@/assets/teams/Debraj.png";
+import akash from "@/assets/trainers/Akash.jpeg";
+import romit from "@/assets/trainers/Romit.jpg";
 import { FaArrowLeft } from "react-icons/fa";
 import Link from "next/link";
 
 export const metadata = {
   title: "Event Schedule | BSides Kolkata 2026",
   description:
-    "Explore the two-day speaker schedule for BSides Kolkata 2026, December 4-5.",
+    "Explore the three-day speaker schedule for BSides Kolkata 2026, December 4-6. Day 3 workshops at IEM.",
 };
 
 const days = [
@@ -79,6 +84,21 @@ const days = [
       { time: "05:05 PM - 06:45 PM", type: "session", sessionTitle: "Valedictory", speakerName: "CU Faculty & BSides Kolkata Team", talkTitle: "Felicitation of Speakers, Volunteer Awards & Closing Ceremony" },
     ],
   },
+  {
+    id: "day-3",
+    label: "DAY 3",
+    date: "Sunday, 6th December 2026",
+    venue: "IEM - Institute of Engineering & Management",
+    sessions: [
+      { time: "09:30 AM - 09:45 AM", type: "break", sessionTitle: "Registration", speakerName: "Check-in & Delegate Collection", talkTitle: "Welcome desk opens" },
+      { time: "10:00 AM - 01:00 PM", type: "workshop", sessionTitle: "Workshop Room 1", speakerName: "Debanjan Saha", image: debanjan, role: "IoT & Hardware Security Researcher @ BugFox Security", talkTitle: "IoT Security and Real-World Hardware Security Assessment (Part 1)" },
+      { time: "10:00 AM - 01:00 PM", type: "workshop", sessionTitle: "Workshop Room 2", speakerName: "Debraj Dey, Akash Majumder & Romit Bakshi", images: [debraj, akash, romit], role: "Threat Intelligence & SOC/SIEM", talkTitle: "Combined Workshop: Detection Engineering, Threat Hunting & Modern Defense Loop (Part 1)" },
+      { time: "01:00 PM - 02:00 PM", type: "break", sessionTitle: "Lunch Break", speakerName: "Networking & Refreshments", talkTitle: "1 Hour Lunch Block" },
+      { time: "02:00 PM - 04:00 PM", type: "workshop", sessionTitle: "Workshop Room 1", speakerName: "Debjeet Banerjee", image: debjit, role: "Malware Developer @ Black Hills Information Security", talkTitle: "Malware Workshop (Part 2)" },
+      { time: "02:00 PM - 04:00 PM", type: "workshop", sessionTitle: "Workshop Room 2", speakerName: "Debraj Dey, Akash Majumder & Romit Bakshi", images: [debraj, akash, romit], role: "Threat Intelligence & SOC/SIEM", talkTitle: "Combined Workshop: Detection Engineering, Threat Hunting & Modern Defense Loop (Part 2)" },
+      { time: "04:00 PM - 04:15 PM", type: "session", sessionTitle: "Day 3 Wrap-up", speakerName: "BSides Kolkata Team", talkTitle: "Workshop Feedback, Certificates & Closing Remarks" },
+    ],
+  },
 ];
 
 function ScheduleItem({ session }) {
@@ -97,9 +117,11 @@ function ScheduleItem({ session }) {
         <p className="mt-2 text-xs font-semibold uppercase tracking-[0.18em] text-white/45">
           {session.type === "talk"
             ? "Speaker session"
-            : session.type === "break"
-              ? "Break"
-              : "Event session"}
+            : session.type === "workshop"
+              ? "Workshop"
+              : session.type === "break"
+                ? "Break"
+                : "Event session"}
         </p>
       </div>
 
@@ -162,15 +184,17 @@ export default function SchedulePage() {
       <div className="mx-auto max-w-5xl">
         <header className="mb-12 text-center">
           <p className="mb-3 text-sm font-bold tracking-[0.25em] text-[#eb4b19]">
-            DECEMBER 4-5, 2026
+            DECEMBER 4-6, 2026
           </p>
           <h1 className="font-[family-name:var(--font-protestG-regular)] text-4xl font-semibold sm:text-5xl">
             Event <span className="text-[#eb4b19]">Schedule</span>
           </h1>
           <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-white/60 sm:text-base">
-            Two days of security talks, community sessions, and networking at
-            BSides Kolkata 2026, Chandramukhi Kadambini Hall, Central Library,
-            University of Calcutta.
+            Three days of security talks, community sessions, and hands-on
+            workshops at BSides Kolkata 2026. Days 1-2 at Chandramukhi
+            Kadambini Hall, Central Library, University of Calcutta. Day 3
+            workshops at IEM. No food is provided on Day 3; short breaks
+            will be observed between sessions.
           </p>
 
           <div className="mt-8 grid gap-3 text-left sm:grid-cols-3">
@@ -218,6 +242,11 @@ export default function SchedulePage() {
                   <h2 className="mt-1 text-2xl font-semibold text-white sm:text-3xl">
                     {day.date}
                   </h2>
+                  {day.venue && (
+                    <p className="mt-1 text-xs font-semibold text-[#eb4b19]">
+                      {day.venue}
+                    </p>
+                  )}
                 </div>
                 <p className="text-sm text-white/50">10:30 AM - 06:45 PM</p>
               </div>
