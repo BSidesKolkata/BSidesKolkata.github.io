@@ -19,7 +19,7 @@ const HeroSection = () => {
 
   useEffect(() => {
     const registrationDeadline = new Date(
-      "2026-12-02T23:59:00+05:30"
+      "2026-12-03T18:00:00+05:30"
     ).getTime();
 
     const updateCountdown = () => {
